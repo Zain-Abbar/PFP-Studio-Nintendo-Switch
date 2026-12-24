@@ -91,6 +91,9 @@ void style_apply(const uint8_t *in, uint8_t *out, const Style *s)
                         for (int k = 0; k < 3; k++) t[k] += in[((by + j) * ICON_SIZE + bx + i) * 4 + k];
                 c = (Rgb){ t[0] / 64, t[1] / 64, t[2] / 64 };
             } else if (s->filter) c = filter(s->filter, c, d);
+            if (s->filter) c = mix((Rgb){ p[0], p[1], p[2] }, c, s->strength / 10.f);
+            if (s->contrast) c = contrast(c, 1 + s->contrast * .12f);
+            if (s->bright) { float k = s->bright * 14; c = (Rgb){ c.r + k, c.g + k, c.b + k }; }
             c = (Rgb){ clamp(c.r, 0, 255), clamp(c.g, 0, 255), clamp(c.b, 0, 255) };
 
             // Every border covers the square outside a round window, so it looks right

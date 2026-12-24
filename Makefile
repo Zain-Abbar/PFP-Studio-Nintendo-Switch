@@ -40,7 +40,7 @@ include $(DEVKITPRO)/libnx/switch_rules
 TARGET		:=	PFP-Studio
 APP_TITLE	:=	PFP Studio
 APP_AUTHOR	:=	Zain-Abbar
-APP_VERSION	:=	1.4.0
+APP_VERSION	:=	1.5.0
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=	data
@@ -59,7 +59,7 @@ CFLAGS	+=	$(INCLUDE) -D__SWITCH__
 
 CXXFLAGS	:= $(CFLAGS) -fno-rtti -fno-exceptions
 
-ASFLAGS	:=	-g $(ARCH)
+ASFLAGS	:=	-g $(ARCH) -I$(TOPDIR)/assets
 LDFLAGS	=	-specs=$(DEVKITPRO)/libnx/switch.specs -g $(ARCH) -Wl,-Map,$(notdir $*.map)
 
 LIBS	:= -lnx -lm
