@@ -1670,34 +1670,8 @@ Copyright The Noto Project Authors (https://github.com/notofonts/arabic). `asset
 reduced copy with only the Arabic characters.
 
 ```
-This Font Software is licensed under the SIL Open Font License,
-Version 1.1.
-License: OFL-1.1
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
 
-Files:
-debian/*
-Copyright:
- 2013-2020, Jonas Smedegaard <dr@jones.dk>
- 2020, Purism, SPC
- 2013, Vasudev Kamath <kamathvasudev@gmail.com>
-License-Grant:
-This program is free software;
-you can redistribute it and/or modify it
-under the terms of the GNU General Public License
-as published by the Free Software Foundation;
-either version 3, or (at your option) any later version.
-License: GPL-3+
-
-Files:
-debian/NotoMono/NotoMono-Regular.ttf
-Copyright:
- 2007, Google Inc.
-License-Grant:
-This Font Software is licensed under the SIL Open Font License,
-Version 1.1.
-License: OFL-1.1
-
-License: OFL-1.1
 PREAMBLE
 
 The goals of the Open Font License (OFL) are to stimulate
