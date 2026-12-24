@@ -5,9 +5,13 @@ It needs a console running custom firmware such as Atmosphere.
 
 ![Customize screen](docs/customize.png)
 
-| Choose a user | Pick a picture | Position it |
+| Choose a user | Pick a picture | Send from your phone |
 | --- | --- | --- |
-| ![Users](docs/users.png) | ![Pictures](docs/pictures.png) | ![Crop](docs/crop.png) |
+| ![Users](docs/users.png) | ![Picture grid](docs/pictures.png) | ![Phone upload](docs/phone.png) |
+
+| Position it | Check both shapes | Arabic layout |
+| --- | --- | --- |
+| ![Crop](docs/crop.png) | ![Confirm](docs/confirm.png) | ![Arabic](docs/arabic.png) |
 
 ## Use
 
